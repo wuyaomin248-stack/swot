@@ -1,3 +1,15 @@
+<!-- repository-notice:start -->
+> **本分支简介**：教育机构邮箱域名数据集与识别库，用于辅助教育优惠资格判断。
+>
+> **来源**：本仓库分支来自 [JetBrains/swot](https://github.com/JetBrains/swot)，保留 JetBrains 及贡献者署名；本分支不是 JetBrains 官方审核或授权入口。
+>
+> **许可**：沿用 [MIT](LICENSE.txt)，域名数据与识别结果不授予教育优惠、软件授权或第三方商标使用权。
+>
+> **免责声明**：域名收录可能滞后或有误，也不证明具体使用者具有在校身份；资格与优惠以服务方实际审核为准，不保证申请成功。数据使用应遵守适用法律与隐私要求。内容按“现状”提供，不作担保；保证排除与责任范围以适用法律及已有许可为准，不排除法定责任，也不增加与许可证冲突的限制。权利问题可通过[维护者 GitHub 主页](https://github.com/wuyaomin248-stack)联系。
+<!-- repository-notice:end -->
+
+---
+
 [![official JetBrains project](http://jb.gg/badges/official.svg)](https://confluence.jetbrains.com/display/ALL/JetBrains+on+GitHub)
 # swot
 
